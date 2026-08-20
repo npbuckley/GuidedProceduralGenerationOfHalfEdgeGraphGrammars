@@ -1,4 +1,4 @@
-# Guided Half-Edge Graph Grammars
+# Constrained and Guided Procedural Generation of Half-Edge Graph Grammars
 This repository contains the code for the thesis "Constained and Guided Procedural Generation of Half-Edge Graph Grammars". This repository is a fork of [Procedural Modeling Using Graph Grammars](https://github.com/merrell42/Procedural-Modeling-Using-Graph-Grammars) by Dr Paul Merrell. The README file of this repository contains a thorough description of the base code and graph grammars.
 
 ## Contributions
